@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.github.com)",
+      "WebFetch(domain:nvie.com)",
+      "WebFetch(domain:www.atlassian.com)",
+      "WebFetch(domain:guides.github.com)",
+      "WebFetch(domain:www.gitkraken.com)",
+      "WebFetch(domain:githubflow.github.io)",
+      "WebFetch(domain:www.flagship.io)",
+      "WebFetch(domain:www.alexhyett.com)",
+      "WebFetch(domain:cdn.hashnode.com)",
+      "Bash(dir:*)",
+      "Skill(slidev)"
+    ]
+  }
+}
